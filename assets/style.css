@@ -18,3 +18,13 @@ input{width:100%;max-width:480px;padding:15px;border:1px solid #ddd;border-radiu
 .empty{padding:35px;text-align:center;background:white;border-radius:12px;margin-top:20px}
 footer{padding:30px;text-align:center;background:#202331;color:white;margin-top:50px}
 [hidden]{display:none}
+/* URL36 product guide cards */
+.product-art{display:flex;align-items:center;justify-content:center;min-height:115px;margin-bottom:12px;border-radius:12px;background:#f0efff;font-size:52px}
+.detail-art{max-width:240px;min-height:150px}
+.product-category{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#635bdb}
+.card h2{font-size:19px;line-height:1.35}
+.card p{line-height:1.55}
+.card-actions,.detail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.text-link{display:inline-block;padding:10px 12px;border:1px solid #d8d6f5;border-radius:8px}
+.feature-list{line-height:1.8;padding-left:22px}
+.affiliate-note{font-size:13px;color:#555;margin-top:22px}
